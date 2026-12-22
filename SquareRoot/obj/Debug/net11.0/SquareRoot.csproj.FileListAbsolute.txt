@@ -1,0 +1,17 @@
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.GeneratedMSBuildEditorConfig.editorconfig
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.AssemblyInfoInputs.cache
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.AssemblyInfo.cs
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.csproj.CoreCompileInputs.cache
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.sourcelink.json
+/home/chef/c0de/dot/SquareRoot/bin/Debug/net11.0/SquareRoot
+/home/chef/c0de/dot/SquareRoot/bin/Debug/net11.0/SquareRoot.deps.json
+/home/chef/c0de/dot/SquareRoot/bin/Debug/net11.0/SquareRoot.runtimeconfig.json
+/home/chef/c0de/dot/SquareRoot/bin/Debug/net11.0/SquareRoot.runtimeconfig.dev.json
+/home/chef/c0de/dot/SquareRoot/bin/Debug/net11.0/SquareRoot.dll
+/home/chef/c0de/dot/SquareRoot/bin/Debug/net11.0/SquareRoot.pdb
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.dll
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/refint/SquareRoot.dll
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.pdb
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.genruntimeconfig.cache
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/ref/SquareRoot.dll
+/home/chef/c0de/dot/SquareRoot/obj/Debug/net11.0/SquareRoot.csproj.Up2Date
