@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SquareRoot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef25a96474f59c3ea859ce59e46709fd3c9ed753")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c7be6587d597dca55db733b51fd1e79a8f153fac")]
 [assembly: System.Reflection.AssemblyProductAttribute("SquareRoot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SquareRoot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
