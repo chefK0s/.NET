@@ -1,0 +1,17 @@
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/bin/Debug/net11.0/ExcelentOrNot
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/bin/Debug/net11.0/ExcelentOrNot.deps.json
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/bin/Debug/net11.0/ExcelentOrNot.runtimeconfig.json
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/bin/Debug/net11.0/ExcelentOrNot.runtimeconfig.dev.json
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/bin/Debug/net11.0/ExcelentOrNot.dll
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/bin/Debug/net11.0/ExcelentOrNot.pdb
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ExcelentOrNot.GeneratedMSBuildEditorConfig.editorconfig
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ExcelentOrNot.AssemblyInfoInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ExcelentOrNot.AssemblyInfo.cs
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ExcelentOrNot.csproj.CoreCompileInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ExcelentOrNot.sourcelink.json
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ExcelentOrNot.dll
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/refint/ExcelentOrNot.dll
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ExcelentOrNot.pdb
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ExcelentOrNot.genruntimeconfig.cache
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/ref/ExcelentOrNot.dll
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentOrNot/obj/Debug/net11.0/Excelent.5BFC8201.Up2Date

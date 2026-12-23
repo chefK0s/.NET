@@ -1,0 +1,17 @@
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/bin/Debug/net11.0/ThreeSame
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/bin/Debug/net11.0/ThreeSame.deps.json
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/bin/Debug/net11.0/ThreeSame.runtimeconfig.json
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/bin/Debug/net11.0/ThreeSame.runtimeconfig.dev.json
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/bin/Debug/net11.0/ThreeSame.dll
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/bin/Debug/net11.0/ThreeSame.pdb
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.GeneratedMSBuildEditorConfig.editorconfig
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.AssemblyInfoInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.AssemblyInfo.cs
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.csproj.CoreCompileInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.sourcelink.json
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.dll
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/refint/ThreeSame.dll
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.pdb
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.genruntimeconfig.cache
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ref/ThreeSame.dll
+/home/chefk0s/c0de/net/ConditionStruct/ThreeSame/obj/Debug/net11.0/ThreeSame.csproj.Up2Date

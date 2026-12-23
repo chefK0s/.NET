@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/chef/c0de/dot/Calculations_expressions/SquareRoot/SquareRoot.csproj": {}
+    "/home/chefk0s/c0de/net/Calculations_expressions/SquareRoot/SquareRoot.csproj": {}
   },
   "projects": {
-    "/home/chef/c0de/dot/Calculations_expressions/SquareRoot/SquareRoot.csproj": {
+    "/home/chefk0s/c0de/net/Calculations_expressions/SquareRoot/SquareRoot.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/SquareRoot/SquareRoot.csproj",
+        "projectUniqueName": "/home/chefk0s/c0de/net/Calculations_expressions/SquareRoot/SquareRoot.csproj",
         "projectName": "SquareRoot",
-        "projectPath": "/home/chef/c0de/dot/Calculations_expressions/SquareRoot/SquareRoot.csproj",
-        "packagesPath": "/home/chef/.nuget/packages/",
-        "outputPath": "/home/chef/c0de/dot/Calculations_expressions/SquareRoot/obj/",
+        "projectPath": "/home/chefk0s/c0de/net/Calculations_expressions/SquareRoot/SquareRoot.csproj",
+        "packagesPath": "/home/chefk0s/.nuget/packages/",
+        "outputPath": "/home/chefk0s/c0de/net/Calculations_expressions/SquareRoot/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/chef/.nuget/NuGet/NuGet.Config"
+          "/home/chefk0s/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"

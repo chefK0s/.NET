@@ -1,0 +1,17 @@
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/bin/Debug/net11.0/ExcelentGrade
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/bin/Debug/net11.0/ExcelentGrade.deps.json
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/bin/Debug/net11.0/ExcelentGrade.runtimeconfig.json
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/bin/Debug/net11.0/ExcelentGrade.runtimeconfig.dev.json
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/bin/Debug/net11.0/ExcelentGrade.dll
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/bin/Debug/net11.0/ExcelentGrade.pdb
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ExcelentGrade.GeneratedMSBuildEditorConfig.editorconfig
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ExcelentGrade.AssemblyInfoInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ExcelentGrade.AssemblyInfo.cs
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ExcelentGrade.csproj.CoreCompileInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ExcelentGrade.sourcelink.json
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ExcelentGrade.dll
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/refint/ExcelentGrade.dll
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ExcelentGrade.pdb
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ExcelentGrade.genruntimeconfig.cache
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/ref/ExcelentGrade.dll
+/home/chefk0s/c0de/net/ConditionStruct/ExcelentGrade/obj/Debug/net11.0/Excelent.6FBF349F.Up2Date

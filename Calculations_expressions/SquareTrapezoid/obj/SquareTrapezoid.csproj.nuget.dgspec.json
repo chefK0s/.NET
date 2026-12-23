@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/chef/c0de/dot/Calculations_expressions/SquareTrapezoid/SquareTrapezoid.csproj": {}
+    "/home/chefk0s/c0de/net/Calculations_expressions/SquareTrapezoid/SquareTrapezoid.csproj": {}
   },
   "projects": {
-    "/home/chef/c0de/dot/Calculations_expressions/SquareTrapezoid/SquareTrapezoid.csproj": {
+    "/home/chefk0s/c0de/net/Calculations_expressions/SquareTrapezoid/SquareTrapezoid.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/SquareTrapezoid/SquareTrapezoid.csproj",
+        "projectUniqueName": "/home/chefk0s/c0de/net/Calculations_expressions/SquareTrapezoid/SquareTrapezoid.csproj",
         "projectName": "SquareTrapezoid",
-        "projectPath": "/home/chef/c0de/dot/Calculations_expressions/SquareTrapezoid/SquareTrapezoid.csproj",
-        "packagesPath": "/home/chef/.nuget/packages/",
-        "outputPath": "/home/chef/c0de/dot/Calculations_expressions/SquareTrapezoid/obj/",
+        "projectPath": "/home/chefk0s/c0de/net/Calculations_expressions/SquareTrapezoid/SquareTrapezoid.csproj",
+        "packagesPath": "/home/chefk0s/.nuget/packages/",
+        "outputPath": "/home/chefk0s/c0de/net/Calculations_expressions/SquareTrapezoid/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/chef/.nuget/NuGet/NuGet.Config"
+          "/home/chefk0s/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"

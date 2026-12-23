@@ -1,0 +1,17 @@
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/bin/Debug/net11.0/BiggerNum
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/bin/Debug/net11.0/BiggerNum.deps.json
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/bin/Debug/net11.0/BiggerNum.runtimeconfig.json
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/bin/Debug/net11.0/BiggerNum.runtimeconfig.dev.json
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/bin/Debug/net11.0/BiggerNum.dll
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/bin/Debug/net11.0/BiggerNum.pdb
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.GeneratedMSBuildEditorConfig.editorconfig
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.AssemblyInfoInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.AssemblyInfo.cs
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.csproj.CoreCompileInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.sourcelink.json
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.dll
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/refint/BiggerNum.dll
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.pdb
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.genruntimeconfig.cache
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/ref/BiggerNum.dll
+/home/chefk0s/c0de/net/ConditionStruct/BiggerNum/obj/Debug/net11.0/BiggerNum.csproj.Up2Date

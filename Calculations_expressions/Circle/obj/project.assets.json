@@ -8,19 +8,19 @@
     "net11.0": []
   },
   "packageFolders": {
-    "/home/chef/.nuget/packages/": {}
+    "/home/chefk0s/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/Circle/Circle.csproj",
+      "projectUniqueName": "/home/chefk0s/c0de/net/Calculations_expressions/Circle/Circle.csproj",
       "projectName": "Circle",
-      "projectPath": "/home/chef/c0de/dot/Calculations_expressions/Circle/Circle.csproj",
-      "packagesPath": "/home/chef/.nuget/packages/",
-      "outputPath": "/home/chef/c0de/dot/Calculations_expressions/Circle/obj/",
+      "projectPath": "/home/chefk0s/c0de/net/Calculations_expressions/Circle/Circle.csproj",
+      "packagesPath": "/home/chefk0s/.nuget/packages/",
+      "outputPath": "/home/chefk0s/c0de/net/Calculations_expressions/Circle/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/chef/.nuget/NuGet/NuGet.Config"
+        "/home/chefk0s/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net11.0"

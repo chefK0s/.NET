@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/chef/c0de/dot/Calculations_expressions/RectangeArea/RectangeArea.csproj": {}
+    "/home/chefk0s/c0de/net/Calculations_expressions/RectangeArea/RectangeArea.csproj": {}
   },
   "projects": {
-    "/home/chef/c0de/dot/Calculations_expressions/RectangeArea/RectangeArea.csproj": {
+    "/home/chefk0s/c0de/net/Calculations_expressions/RectangeArea/RectangeArea.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/RectangeArea/RectangeArea.csproj",
+        "projectUniqueName": "/home/chefk0s/c0de/net/Calculations_expressions/RectangeArea/RectangeArea.csproj",
         "projectName": "RectangeArea",
-        "projectPath": "/home/chef/c0de/dot/Calculations_expressions/RectangeArea/RectangeArea.csproj",
-        "packagesPath": "/home/chef/.nuget/packages/",
-        "outputPath": "/home/chef/c0de/dot/Calculations_expressions/RectangeArea/obj/",
+        "projectPath": "/home/chefk0s/c0de/net/Calculations_expressions/RectangeArea/RectangeArea.csproj",
+        "packagesPath": "/home/chefk0s/.nuget/packages/",
+        "outputPath": "/home/chefk0s/c0de/net/Calculations_expressions/RectangeArea/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/chef/.nuget/NuGet/NuGet.Config"
+          "/home/chefk0s/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"

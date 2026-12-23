@@ -1,0 +1,17 @@
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/bin/Debug/net11.0/EvenOrOdd
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/bin/Debug/net11.0/EvenOrOdd.deps.json
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/bin/Debug/net11.0/EvenOrOdd.runtimeconfig.json
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/bin/Debug/net11.0/EvenOrOdd.runtimeconfig.dev.json
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/bin/Debug/net11.0/EvenOrOdd.dll
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/bin/Debug/net11.0/EvenOrOdd.pdb
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.GeneratedMSBuildEditorConfig.editorconfig
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.AssemblyInfoInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.AssemblyInfo.cs
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.csproj.CoreCompileInputs.cache
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.sourcelink.json
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.dll
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/refint/EvenOrOdd.dll
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.pdb
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.genruntimeconfig.cache
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/ref/EvenOrOdd.dll
+/home/chefk0s/c0de/net/ConditionStruct/EvenOrOdd/obj/Debug/net11.0/EvenOrOdd.csproj.Up2Date

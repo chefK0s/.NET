@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/chef/c0de/dot/Calculations_expressions/1000days/1000days.csproj": {}
+    "/home/chefk0s/c0de/net/Calculations_expressions/1000days/1000days.csproj": {}
   },
   "projects": {
-    "/home/chef/c0de/dot/Calculations_expressions/1000days/1000days.csproj": {
+    "/home/chefk0s/c0de/net/Calculations_expressions/1000days/1000days.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/1000days/1000days.csproj",
+        "projectUniqueName": "/home/chefk0s/c0de/net/Calculations_expressions/1000days/1000days.csproj",
         "projectName": "1000days",
-        "projectPath": "/home/chef/c0de/dot/Calculations_expressions/1000days/1000days.csproj",
-        "packagesPath": "/home/chef/.nuget/packages/",
-        "outputPath": "/home/chef/c0de/dot/Calculations_expressions/1000days/obj/",
+        "projectPath": "/home/chefk0s/c0de/net/Calculations_expressions/1000days/1000days.csproj",
+        "packagesPath": "/home/chefk0s/.nuget/packages/",
+        "outputPath": "/home/chefk0s/c0de/net/Calculations_expressions/1000days/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/chef/.nuget/NuGet/NuGet.Config"
+          "/home/chefk0s/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"

@@ -8,19 +8,19 @@
     "net11.0": []
   },
   "packageFolders": {
-    "/home/chef/.nuget/packages/": {}
+    "/home/chefk0s/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/Greetings/Greetings.csproj",
+      "projectUniqueName": "/home/chefk0s/c0de/net/Calculations_expressions/Greetings/Greetings.csproj",
       "projectName": "Greetings",
-      "projectPath": "/home/chef/c0de/dot/Calculations_expressions/Greetings/Greetings.csproj",
-      "packagesPath": "/home/chef/.nuget/packages/",
-      "outputPath": "/home/chef/c0de/dot/Calculations_expressions/Greetings/obj/",
+      "projectPath": "/home/chefk0s/c0de/net/Calculations_expressions/Greetings/Greetings.csproj",
+      "packagesPath": "/home/chefk0s/.nuget/packages/",
+      "outputPath": "/home/chefk0s/c0de/net/Calculations_expressions/Greetings/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/chef/.nuget/NuGet/NuGet.Config"
+        "/home/chefk0s/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
