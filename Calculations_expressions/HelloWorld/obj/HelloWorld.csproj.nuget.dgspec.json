@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/chef/c0de/dot/HelloWorld/HelloWorld.csproj": {}
+    "/home/chef/c0de/dot/Calculations_expressions/HelloWorld/HelloWorld.csproj": {}
   },
   "projects": {
-    "/home/chef/c0de/dot/HelloWorld/HelloWorld.csproj": {
+    "/home/chef/c0de/dot/Calculations_expressions/HelloWorld/HelloWorld.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/chef/c0de/dot/HelloWorld/HelloWorld.csproj",
+        "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/HelloWorld/HelloWorld.csproj",
         "projectName": "HelloWorld",
-        "projectPath": "/home/chef/c0de/dot/HelloWorld/HelloWorld.csproj",
+        "projectPath": "/home/chef/c0de/dot/Calculations_expressions/HelloWorld/HelloWorld.csproj",
         "packagesPath": "/home/chef/.nuget/packages/",
-        "outputPath": "/home/chef/c0de/dot/HelloWorld/obj/",
+        "outputPath": "/home/chef/c0de/dot/Calculations_expressions/HelloWorld/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/chef/.nuget/NuGet/NuGet.Config"

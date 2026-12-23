@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/chef/c0de/dot/SquareRoot/SquareRoot.csproj",
+      "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/SquareRoot/SquareRoot.csproj",
       "projectName": "SquareRoot",
-      "projectPath": "/home/chef/c0de/dot/SquareRoot/SquareRoot.csproj",
+      "projectPath": "/home/chef/c0de/dot/Calculations_expressions/SquareRoot/SquareRoot.csproj",
       "packagesPath": "/home/chef/.nuget/packages/",
-      "outputPath": "/home/chef/c0de/dot/SquareRoot/obj/",
+      "outputPath": "/home/chef/c0de/dot/Calculations_expressions/SquareRoot/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/chef/.nuget/NuGet/NuGet.Config"

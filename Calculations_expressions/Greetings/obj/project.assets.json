@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/chef/c0de/dot/Greetings/Greetings.csproj",
+      "projectUniqueName": "/home/chef/c0de/dot/Calculations_expressions/Greetings/Greetings.csproj",
       "projectName": "Greetings",
-      "projectPath": "/home/chef/c0de/dot/Greetings/Greetings.csproj",
+      "projectPath": "/home/chef/c0de/dot/Calculations_expressions/Greetings/Greetings.csproj",
       "packagesPath": "/home/chef/.nuget/packages/",
-      "outputPath": "/home/chef/c0de/dot/Greetings/obj/",
+      "outputPath": "/home/chef/c0de/dot/Calculations_expressions/Greetings/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/chef/.nuget/NuGet/NuGet.Config"

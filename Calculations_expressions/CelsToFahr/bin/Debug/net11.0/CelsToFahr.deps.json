@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "CelsToFahr/1.0.0": {
+        "runtime": {
+          "CelsToFahr.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CelsToFahr/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/bin/Debug/net11.0/CelsToFahr
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/bin/Debug/net11.0/CelsToFahr.deps.json
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/bin/Debug/net11.0/CelsToFahr.runtimeconfig.json
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/bin/Debug/net11.0/CelsToFahr.runtimeconfig.dev.json
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/bin/Debug/net11.0/CelsToFahr.dll
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/bin/Debug/net11.0/CelsToFahr.pdb
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.GeneratedMSBuildEditorConfig.editorconfig
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.AssemblyInfoInputs.cache
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.AssemblyInfo.cs
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.csproj.CoreCompileInputs.cache
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.sourcelink.json
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.dll
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/refint/CelsToFahr.dll
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.pdb
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.genruntimeconfig.cache
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/ref/CelsToFahr.dll
+/home/chef/c0de/dot/Calculations_expressions/CelsToFahr/obj/Debug/net11.0/CelsToFahr.csproj.Up2Date

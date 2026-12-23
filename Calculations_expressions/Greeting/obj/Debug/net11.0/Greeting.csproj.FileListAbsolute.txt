@@ -1,0 +1,17 @@
+/home/chef/c0de/dot/Calculations_expressions/Greeting/bin/Debug/net11.0/Greeting
+/home/chef/c0de/dot/Calculations_expressions/Greeting/bin/Debug/net11.0/Greeting.deps.json
+/home/chef/c0de/dot/Calculations_expressions/Greeting/bin/Debug/net11.0/Greeting.runtimeconfig.json
+/home/chef/c0de/dot/Calculations_expressions/Greeting/bin/Debug/net11.0/Greeting.runtimeconfig.dev.json
+/home/chef/c0de/dot/Calculations_expressions/Greeting/bin/Debug/net11.0/Greeting.dll
+/home/chef/c0de/dot/Calculations_expressions/Greeting/bin/Debug/net11.0/Greeting.pdb
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.GeneratedMSBuildEditorConfig.editorconfig
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.AssemblyInfoInputs.cache
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.AssemblyInfo.cs
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.csproj.CoreCompileInputs.cache
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.sourcelink.json
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.dll
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/refint/Greeting.dll
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.pdb
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.genruntimeconfig.cache
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/ref/Greeting.dll
+/home/chef/c0de/dot/Calculations_expressions/Greeting/obj/Debug/net11.0/Greeting.csproj.Up2Date
