@@ -1,0 +1,17 @@
+/home/chef/c0de/dot/Calculations_expressions/Circle/bin/Debug/net11.0/Circle
+/home/chef/c0de/dot/Calculations_expressions/Circle/bin/Debug/net11.0/Circle.deps.json
+/home/chef/c0de/dot/Calculations_expressions/Circle/bin/Debug/net11.0/Circle.runtimeconfig.json
+/home/chef/c0de/dot/Calculations_expressions/Circle/bin/Debug/net11.0/Circle.runtimeconfig.dev.json
+/home/chef/c0de/dot/Calculations_expressions/Circle/bin/Debug/net11.0/Circle.dll
+/home/chef/c0de/dot/Calculations_expressions/Circle/bin/Debug/net11.0/Circle.pdb
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.GeneratedMSBuildEditorConfig.editorconfig
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.AssemblyInfoInputs.cache
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.AssemblyInfo.cs
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.csproj.CoreCompileInputs.cache
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.sourcelink.json
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.dll
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/refint/Circle.dll
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.pdb
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.genruntimeconfig.cache
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/ref/Circle.dll
+/home/chef/c0de/dot/Calculations_expressions/Circle/obj/Debug/net11.0/Circle.csproj.Up2Date
