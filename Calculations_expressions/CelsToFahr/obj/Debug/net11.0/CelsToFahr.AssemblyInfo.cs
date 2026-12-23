@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CelsToFahr")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ae72fb1b5de40fed82934c65afac5c5ac379a621")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57f8ff3917a4f0ad46bc2fc0e6f17ecf0708b13a")]
 [assembly: System.Reflection.AssemblyProductAttribute("CelsToFahr")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CelsToFahr")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,17 @@
+/home/chef/c0de/dot/Calculations_expressions/1000days/bin/Debug/net11.0/1000days
+/home/chef/c0de/dot/Calculations_expressions/1000days/bin/Debug/net11.0/1000days.deps.json
+/home/chef/c0de/dot/Calculations_expressions/1000days/bin/Debug/net11.0/1000days.runtimeconfig.json
+/home/chef/c0de/dot/Calculations_expressions/1000days/bin/Debug/net11.0/1000days.runtimeconfig.dev.json
+/home/chef/c0de/dot/Calculations_expressions/1000days/bin/Debug/net11.0/1000days.dll
+/home/chef/c0de/dot/Calculations_expressions/1000days/bin/Debug/net11.0/1000days.pdb
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.GeneratedMSBuildEditorConfig.editorconfig
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.AssemblyInfoInputs.cache
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.AssemblyInfo.cs
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.csproj.CoreCompileInputs.cache
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.sourcelink.json
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.dll
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/refint/1000days.dll
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.pdb
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.genruntimeconfig.cache
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/ref/1000days.dll
+/home/chef/c0de/dot/Calculations_expressions/1000days/obj/Debug/net11.0/1000days.csproj.Up2Date
